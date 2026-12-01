@@ -1,5 +1,38 @@
 # Changelog
 
+[Compare changes](https://github.com/stacksjs/dnsx/compare/v0.2.5...v0.2.6)
+
+## 🐛 Bug Fixes
+
+- query and decode mail DNS TXT records ([179ba1a](https://github.com/stacksjs/dnsx/commit/179ba1a)) _(by Chris)_
+- **install**: make contributor hooks opt-in ([33bf9df](https://github.com/stacksjs/dnsx/commit/33bf9df)) _(by Chris)_
+- **docs**: use the config keys bunpress actually has ([62a6f81](https://github.com/stacksjs/dnsx/commit/62a6f81)) _(by Chris)_
+- **release**: make release:patch actually cut a release ([801ab59](https://github.com/stacksjs/dnsx/commit/801ab59)) _(by Chris)_
+- **build**: drop sideEffects:false, which shipped a broken bundle ([a748a39](https://github.com/stacksjs/dnsx/commit/a748a39)) _(by Chris)_
+
+## 📝 Documentation
+
+- link the community as stacksjs.com/discord ([fc7ca22](https://github.com/stacksjs/dnsx/commit/fc7ca22)) _(by Chris)_
+
+## 💚 Continuous Integration
+
+- name the Pantry publish token PANTRY_TOKEN ([efdf1c7](https://github.com/stacksjs/dnsx/commit/efdf1c7)) _(by Chris)_
+
+## 🔧 Chores
+
+- run bun-git-hooks and @stacksjs/logsmith, not the unrelated npm 'git-hooks' and 'logsmith' ([31dc517](https://github.com/stacksjs/dnsx/commit/31dc517)) _(by Chris)_
+- release through @stacksjs/bumpx, not the unrelated npm 'bumpx' ([9b94a68](https://github.com/stacksjs/dnsx/commit/9b94a68)) _(by Chris)_
+- **deps**: declare bun ^1.3.14 in deps.yaml ([ae0e91a](https://github.com/stacksjs/dnsx/commit/ae0e91a)) _(by Chris)_
+
+## 🎉 Miscellaneous
+
+- Merge pull request #2105 from stacksjs/codex/mail-dns-txt ([09612b8](https://github.com/stacksjs/dnsx/commit/09612b8)) _(by Chris)_ ([#2105](https://github.com/stacksjs/dnsx/issues/2105))
+
+## Contributors
+
+- _Chris_
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/dnsx/compare/v0.2.4...v0.2.5)
 
 ## 🧹 Chores
