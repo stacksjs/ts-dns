@@ -1,5 +1,11 @@
 # Changelog
 
+[Compare changes](https://github.com/stacksjs/dnsx/compare/v0.2.6...v0.2.7)
+
+## Contributors
+
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/dnsx/compare/v0.2.5...v0.2.6)
 
 ## 🐛 Bug Fixes
